@@ -1,0 +1,5 @@
+Chicken Burger 180
+Beef Burger 220
+Pizza 250
+Sandwich 120
+Coffee 80
